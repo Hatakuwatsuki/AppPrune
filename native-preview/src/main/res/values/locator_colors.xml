@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_locator_foreground">#152D2C</color>
+    <color name="window_locator_secondary">#425D5B</color>
+    <color name="window_locator_action">#145746</color>
+    <color name="window_locator_primary_marker">#265DA2</color>
+    <color name="window_locator_card_top">#F5FBF8</color>
+    <color name="window_locator_card_middle">#EDF7F2</color>
+    <color name="window_locator_card_bottom">#E2F0EA</color>
+    <color name="window_locator_card_stroke">#A8C8BE</color>
+    <color name="window_locator_panel">#EAF3F0</color>
+    <color name="window_locator_panel_stroke">#BAD0C8</color>
+    <color name="window_locator_copy_background">#D8EAE3</color>
+    <color name="window_locator_primary_row">#DFEEFC</color>
+    <color name="window_locator_row">#EAF3EF</color>
+    <color name="window_locator_ripple">#2F31675A</color>
+</resources>

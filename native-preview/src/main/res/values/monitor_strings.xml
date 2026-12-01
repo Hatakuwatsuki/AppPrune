@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="monitor_title">运行监测</string>
+    <string name="monitor_refresh">刷新运行状态</string>
+    <string name="monitor_refreshing">正在刷新…</string>
+    <string name="monitor_overlay">定位浮窗</string>
+    <string name="monitor_overlay_description">在屏幕上显示前台应用，可以一键复制包名。</string>
+    <string name="monitor_accessibility_scope">用无障碍服务识别窗口属于哪个应用，只读取应用包名。</string>
+    <string name="monitor_open_accessibility">打开无障碍设置</string>
+    <string name="monitor_accessibility_authorized">无障碍设置已授权</string>
+    <string name="monitor_locator_disconnected">定位服务暂未连接。可到系统设置关闭再开启「AppPrune 前台定位」。</string>
+    <string name="monitor_locator_restart_note">系统强行停止 AppPrune 后，需要在无障碍设置重新开启「AppPrune 前台定位」。部分手机划掉最近任务也会触发强停。手机重启后，请先解锁，再查看定位状态。</string>
+    <string name="monitor_wait_for_locator">定位服务连接后可查看。</string>
+    <string name="monitor_foreground">前台应用</string>
+    <string name="monitor_visible">其他可见窗口</string>
+    <string name="monitor_background">后台进程</string>
+    <string name="monitor_app_processes">应用进程</string>
+    <string name="monitor_app_count">%1$d 个应用</string>
+    <string name="monitor_needs_accessibility">开启无障碍服务后可查看。</string>
+    <string name="monitor_no_foreground">暂未识别到前台应用。</string>
+    <string name="monitor_no_visible">没有识别到其他可见的应用窗口。</string>
+    <string name="monitor_no_background">这里暂时没有应用。</string>
+    <string name="monitor_source_limited">安卓只提供一部分运行信息。</string>
+    <string name="monitor_source_root">这是上次通过 Root 读取的应用进程。点右上角刷新查看最新状态。</string>
+    <string name="monitor_source_shizuku">通过已授权的 Shizuku 读取应用进程。</string>
+    <string name="monitor_source_unavailable">暂时无法读取应用进程，可稍后刷新。</string>
+    <string name="monitor_overlay_save_failed">未能切换定位浮窗，请重试。</string>
+</resources>

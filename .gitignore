@@ -1,0 +1,21 @@
+/build/
+/dist/
+/tooling/
+*.jks
+*.keystore
+*.p12
+*.password
+
+# Local archives, build products and signing material
+/archives/
+/审查报告/
+/native-preview/dist/
+/native-preview/backups/
+/native-preview/legacy-1.x/
+/native-preview/.kotlin/
+/native-preview/build.gradle.kts.previous
+/.idea/
+*.idsig
+*.pem
+*.key
+.env

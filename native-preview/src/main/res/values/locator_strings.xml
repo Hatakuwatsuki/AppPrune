@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="window_locator_card" />
+    <item type="id" name="window_locator_header" />
+    <string name="window_locator_service_label">AppPrune 前台定位</string>
+    <string name="window_locator_service_summary">查看当前正在屏幕上显示的应用</string>
+    <string name="window_locator_service_description">AppPrune 通过无障碍服务识别当前可见应用的包名。定位窗可以显示应用名和包名，点「复制」可复制包名。AppPrune 不读取页面文字，不操控其他应用，不保存使用记录。</string>
+    <string name="window_locator_title">前台定位</string>
+    <string name="window_locator_primary">当前前台应用</string>
+    <string name="window_locator_empty">暂未识别到前台应用</string>
+    <string name="window_locator_dismiss_symbol" translatable="false">×</string>
+    <string name="window_locator_dismiss">隐藏定位窗</string>
+    <string name="window_locator_copy">复制</string>
+    <string name="window_locator_copy_package">复制 %1$s 的包名</string>
+    <string name="window_locator_copy_failed">未能复制包名，请重试</string>
+    <string name="window_locator_copied">已复制包名</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="project_repository_url" translatable="false">https://github.com/Hatakuwatsuki/AppPrune</string>
+    <string name="project_repository_copy">复制项目地址</string>
+    <string name="project_repository_copied">项目地址已复制</string>
+    <string name="project_repository_copy_failed">未能复制项目地址</string>
+</resources>
