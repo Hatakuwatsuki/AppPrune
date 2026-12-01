@@ -1,6 +1,6 @@
 # AppPrune
 
-AppPrune 是一款 Android 应用清理工具，由 ShadyM_M 开发。可浏览和卸载应用，也可以通过运行监测与定位浮窗确认当前应用的包名。
+AppPrune 是一款 Android 应用清理工具，可浏览和卸载应用，也可以通过运行监测与定位浮窗确认当前应用的包名。
 
 当前正式版为 2.0.7，支持 Android 12 及以上。[下载正式 APK](https://github.com/Hatakuwatsuki/AppPrune/releases/tag/v2.0.7)
 
